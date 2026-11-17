@@ -41,7 +41,7 @@
     <a href="https://github.com/beerens20/portfolio_target_pyversion"><strong>Explore the docs »</strong></a>
     <br />
     <br />
-    <a href="https://github.com/beerens20/portfolio_target_pyversion">View Demo</a>
+    <a href="https://beerens20-portfolio.streamlit.app/">View Demo</a>
     &middot;
     <a href="https://github.com/beerens20/portfolio_target_pyversion/issues/new?labels=bug&template=bug-report---.md">Report Bug</a>
     &middot;
